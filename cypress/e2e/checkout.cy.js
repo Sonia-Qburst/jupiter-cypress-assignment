@@ -30,10 +30,10 @@ describe('Checkout Flow', () => {
         });
 
         cy.get('#cardType').select('Visa');
-       cy.contains('Card Number')
-  .parent()
-  .find('input')
-  .type('1234 5678 9012 3456');
+        cy.contains('Card Number')
+            .parent()
+            .find('input')
+            .type('1234 5678 9012 3456');
 
 
 
